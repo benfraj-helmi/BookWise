@@ -1,0 +1,36 @@
+# Dossier Visual Studio (fichiers temporaires et index)
+.vs/
+
+# Dossiers de compilation
+bin/
+obj/
+
+# Fichiers de configuration de l'utilisateur (Visual Studio)
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Packages NuGet
+*.nupkg
+packages/
+
+# Fichiers de logs
+*.log
+
+# Fichiers de build locaux
+*.dll
+*.exe
+*.pdb
+
+# Fichiers de configuration locaux
+*.local
+
+# Fichiers générés par Resharper ou Rider
+_ReSharper*/
+*.DotSettings.user
+
+# Autres fichiers temporaires
+*.tmp
+*.bak
+*.swp
